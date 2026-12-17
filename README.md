@@ -24,4 +24,4 @@ Python, SQL, pandas, scikit-learn, XGBoost, LightGBM, Optuna, statsmodels, SHAP,
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/juan-camilo-villamizar-aristizabal-8445761a9/)
+[LinkedIn](https://www.linkedin.com/in/juan-camilo-villamizar/)
